@@ -1,0 +1,10 @@
+#App {
+	display: grid;
+	place-items: center;
+}
+
+#PositionAndDuration {
+	border: 1px solid #fff;
+	padding-left: 2em;
+	padding-right: 2em;
+}

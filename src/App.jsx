@@ -1,7 +1,12 @@
 import './App.css';
+import PositionAndDuration from './components/PositionAndDuration';
 
 function App() {
-	return <></>;
+	return (
+		<div id="App">
+			<PositionAndDuration />
+		</div>
+	);
 }
 
 export default App;
