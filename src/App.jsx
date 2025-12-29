@@ -1,4 +1,4 @@
-import './App.css';
+import './App.scss';
 import PositionAndDuration from './components/PositionAndDuration';
 
 function App() {
